@@ -1,50 +1,130 @@
-# Welcome to your Expo app 👋
+# 🚀 DizzAí! iOS
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Saiba como está o lugar AGORA!**
 
-## Get started
+Um app inovador de informação em tempo real sobre movimentação e ambiente dos locais no Distrito Federal. Tipo um Waze para ambientes sociais.
 
-1. Install dependencies
+## ✨ Funcionalidades
 
-   ```bash
-   npm install
-   ```
+- 🗺️ **Mapa Interativo** - Visualize todos os lugares do DF em tempo real
+- 📊 **Status em Tempo Real** - Veja lotação, vibe, preço, música e atendimento
+- 📢 **Reports da Comunidade** - Usuários informam como está cada lugar
+- 📰 **Feed de Atividades** - Acompanhe o que está acontecendo agora
+- 🚨 **Alertas Inteligentes** - Receba notificações de lugares que você segue
+- ❤️ **Favoritos** - Salve seus lugares preferidos
+- 📝 **Histórico Pessoal** - Veja onde você já foi
+- 🏆 **Ranking** - Descubra os melhores lugares
+- 💬 **Chat por Lugar** - Converse com outros usuários no local
+- 📱 **Compartilhamento Social** - Compartilhe com amigos
 
-2. Start the app
+## 🛠️ Stack Técnico
 
-   ```bash
-   npx expo start
-   ```
+- **Framework:** Expo + React Native
+- **Linguagem:** TypeScript
+- **Maps:** React Native Maps
+- **Build:** GitHub Actions
+- **Deployment:** Expo Cloud → App Store
 
-In the output, you'll find options to open the app in a
+## 📱 Como Usar
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+### Instalação Local
 
 ```bash
-npm run reset-project
+# Clonar repositório
+git clone https://github.com/seu-usuario/dizzai-app-ios.git
+cd dizzai-app-ios
+
+# Instalar dependências
+npm install
+
+# Rodar em desenvolvimento
+npm start
+
+# Abrir no iPhone (com Expo Go)
+# Escaneie o QR code com seu iPhone
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Rodar no Simulador
 
-## Learn more
+```bash
+# iOS (requer Mac com Xcode)
+npm run ios
 
-To learn more about developing your project with Expo, look at the following resources:
+# Android
+npm run android
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+# Web
+npm run web
+```
 
-## Join the community
+## 📚 Documentação
 
-Join our community of developers creating universal apps.
+- **[GUIA_GITHUB_DIDATICO.md](./GUIA_GITHUB_DIDATICO.md)** - Guia completo passo a passo para colocar no GitHub
+- **[ARQUITETURA.md](./ARQUITETURA.md)** - Arquitetura técnica do projeto
+- **[CONTRIBUINDO.md](./CONTRIBUINDO.md)** - Como contribuir
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🎨 Design
+
+- **Cores:** Verde Vibrante (#00D084), Azul (#0066FF), Laranja (#FF6B35)
+- **Tema:** Dark/Moderno com acentos neon
+- **Tipografia:** Sistema nativo do iOS
+
+## 🔐 Segurança
+
+- ✅ Autenticação com Manus OAuth
+- ✅ Dados criptografados em trânsito
+- ✅ Sem armazenamento de senhas localmente
+- ✅ Permissões de localização solicitadas
+
+## 📊 Dados
+
+O app contém informações sobre 65 lugares do DF:
+
+- 🍽️ Restaurantes
+- 🍺 Bares
+- 🎉 Casas Noturnas
+- 🏞️ Parques
+- 🏨 Hotéis
+- 🎬 Cinemas
+- 🎪 Eventos
+- E muito mais!
+
+## 🚀 Deploy
+
+### Publicar na App Store
+
+```bash
+# Build para iOS
+npx expo build:ios
+
+# Enviar para App Store
+# Use o Transporter ou Xcode
+```
+
+Veja [GUIA_GITHUB_DIDATICO.md](./GUIA_GITHUB_DIDATICO.md) para instruções detalhadas.
+
+## 🤝 Contribuindo
+
+Quer contribuir? Veja [CONTRIBUINDO.md](./CONTRIBUINDO.md) para saber como.
+
+## 📄 Licença
+
+MIT - Veja [LICENSE](./LICENSE) para detalhes.
+
+## 📞 Suporte
+
+- 📧 Email: suporte@dizzai.com
+- 🐛 Issues: https://github.com/seu-usuario/dizzai-app-ios/issues
+- 💬 Discussões: https://github.com/seu-usuario/dizzai-app-ios/discussions
+
+## 🙏 Agradecimentos
+
+- Expo por facilitar o desenvolvimento
+- React Native pela excelente documentação
+- Comunidade de desenvolvedores
+
+---
+
+**DizzAí! - Saiba como está o lugar AGORA! 🚀**
+
+Desenvolvido com ❤️ em Brasília
